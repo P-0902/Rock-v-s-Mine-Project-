@@ -1,4 +1,4 @@
-Rock vs Mine Prediction using SONAR Data (Python)
+# Rock vs Mine Prediction using SONAR Data (Python)
 – Implemented a machine learning classification model to predict whether an object detected by SONAR signals is a rock or a mine using Python libraries. 
 YouTube
 
